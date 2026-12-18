@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "D:\\\u0422\u0420\u041F\u041E\\pr8\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\service\\refreshtokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\service\\refreshtokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\service\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\service\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\models\\trpopr8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\models\\trpopr8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,20 +35,8 @@
       "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\service\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\service\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\models\\trpopr8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|solutionrelative:pr8\\models\\trpopr8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|pr8\\pr8.csproj|d:\\\u0442\u0440\u043F\u043E\\pr8\\pr8\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -64,7 +68,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "UserService.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Service\\UserService.cs",
               "RelativeDocumentMoniker": "pr8\\Service\\UserService.cs",
@@ -74,6 +78,19 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-11T13:05:10.147Z",
               "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RefreshTokenService.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Service\\RefreshTokenService.cs",
+              "RelativeDocumentMoniker": "pr8\\Service\\RefreshTokenService.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Service\\RefreshTokenService.cs",
+              "RelativeToolTip": "pr8\\Service\\RefreshTokenService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T14:31:24.234Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -93,7 +110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Task.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Models\\Task.cs",
               "RelativeDocumentMoniker": "pr8\\Models\\Task.cs",
@@ -101,24 +118,24 @@
               "RelativeToolTip": "pr8\\Models\\Task.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T13:37:28.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T13:37:28.902Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "TaskService.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Service\\TaskService.cs",
               "RelativeDocumentMoniker": "pr8\\Service\\TaskService.cs",
               "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Service\\TaskService.cs",
               "RelativeToolTip": "pr8\\Service\\TaskService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T13:36:19.775Z"
+              "WhenOpened": "2026-11-11T13:36:19.775Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "DbService.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Service\\DbService.cs",
               "RelativeDocumentMoniker": "pr8\\Service\\DbService.cs",
@@ -126,51 +143,50 @@
               "RelativeToolTip": "pr8\\Service\\DbService.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAzwBYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T13:03:33.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T13:03:33.245Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "TasksController.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Controllers\\TasksController.cs",
               "RelativeDocumentMoniker": "pr8\\Controllers\\TasksController.cs",
               "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Controllers\\TasksController.cs",
               "RelativeToolTip": "pr8\\Controllers\\TasksController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAswBQAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T12:06:53.017Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Auth.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Controllers\\Auth.cs",
               "RelativeDocumentMoniker": "pr8\\Controllers\\Auth.cs",
               "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Controllers\\Auth.cs",
               "RelativeToolTip": "pr8\\Controllers\\Auth.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAAAE0AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwBYAAABzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T11:14:55.557Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Program.cs",
               "RelativeDocumentMoniker": "pr8\\Program.cs",
               "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Program.cs",
               "RelativeToolTip": "pr8\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAwwGYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T11:12:42.109Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "User.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Models\\User.cs",
               "RelativeDocumentMoniker": "pr8\\Models\\User.cs",
@@ -182,15 +198,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "TrpoPr8Context.cs",
               "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Models\\TrpoPr8Context.cs",
               "RelativeDocumentMoniker": "pr8\\Models\\TrpoPr8Context.cs",
               "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr8\\pr8\\Models\\TrpoPr8Context.cs",
               "RelativeToolTip": "pr8\\Models\\TrpoPr8Context.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T10:45:23.329Z"
+              "WhenOpened": "2026-11-10T10:45:23.329Z",
+              "EditorCaption": ""
             }
           ]
         }

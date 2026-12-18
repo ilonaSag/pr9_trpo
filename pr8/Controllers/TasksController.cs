@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using pr8.Models;
 using pr8.Service;
 using Task = pr8.Models.Task;
@@ -11,103 +12,105 @@ namespace pr8.Controllers
     [Authorize]
     public class TaskController : ControllerBase
     {
-        private readonly TaskService _taskService;
-
-        public TaskController()
-        {
-            _taskService = new TaskService();
-        }
-
-        [HttpGet]
-        [Authorize(Roles = "User, Admin")]
-        public IActionResult GetTasks()
-        {
-            return Ok(_taskService.GetAll().Where(p => p.OwnerLogin == User.Identity?.Name));
-        }
-
-        [HttpGet("{id}")]
-        [Authorize(Roles = "User, Admin")]
-        public IActionResult GetTask([FromRoute] int id)
-        {
-            if (_taskService.GetAll().Any(p => p.Id == id))
+            private readonly TrpoPr8Context _context;
+            public TaskController(TrpoPr8Context context)
             {
-                if (User.IsInRole("Admin"))
-                    return Ok(_taskService.GetAll().Where(p => p.Id == id));
-
-                if (_taskService.GetAll().Any(p => p.OwnerLogin == User.Identity?.Name && p.Id == id))
-                    return Ok(_taskService.GetAll().Where(p => p.OwnerLogin == User.Identity?.Name && p.Id == id));
-
-                return Forbid();
+                _context = context;
             }
-            return NotFound();
-        }
-
-        public record TaskAddDto(string title, string description);
-        [HttpPost]
-        [Authorize(Roles = "User, Admin")]
-        public IActionResult CreateTask(TaskAddDto taskDto)
-        {
-            if (String.IsNullOrWhiteSpace(taskDto.title) || String.IsNullOrWhiteSpace(taskDto.description))
-                return Conflict();
-            var task = new Task
+            [HttpGet]
+            public async Task<ActionResult<IEnumerable<Models.Task>>> GetAllOwn()
             {
-                Title = taskDto.title,
-                Description = taskDto.description,
-                OwnerLogin = User.Identity?.Name,
-                IsCompleted = false,
-            };
+                var currentUser = User.Identity?.Name;
 
-            _taskService.Add(task);
-            return Created($"/api/v1/tasks/{task.Id}", task);
-        }
+                var list = await _context.Tasks.Where(t => t.OwnerLogin == currentUser).ToListAsync();
+                return Ok(list);
+            }
 
-        public record TaskUpdateDto(string title, string description, bool isCompleted);
-        [HttpPut("{id}")]
-        [Authorize(Roles = "User, Admin")]
-        public IActionResult PutTask([FromRoute] int id, TaskUpdateDto taskDto)
-        {
-            if (String.IsNullOrWhiteSpace(taskDto.title) || String.IsNullOrWhiteSpace(taskDto.description))
-                return Conflict();
-            if (_taskService.GetAll().Any(p => p.Id == id))
+            [HttpGet("{id:int}")]
+            public async Task<ActionResult<Models.Task>> GetById(int id)
             {
-                if (User.IsInRole("Admin") || _taskService.GetAll().Any(p => p.OwnerLogin == User.Identity?.Name && p.Id == id))
+                var task = await _context.Tasks.FindAsync(id);
+                if (task == null)
+                    return NotFound();
+
+                var currentUser = User.Identity?.Name;
+                var isAdmin = User.IsInRole("Admin");
+                if (!isAdmin && task.OwnerLogin != currentUser)
+                    return Forbid();
+
+                return Ok(task);
+            }
+
+            public record TaskRequest(string Title, string Description);
+            [HttpPost]
+            public async Task<ActionResult<Models.Task>> CreateTask([FromBody] TaskRequest request)
+            {
+                if (!ModelState.IsValid)
+                    return BadRequest("Некорректно заполнены поля");
+
+                if (string.IsNullOrWhiteSpace(request.Title) || string.IsNullOrWhiteSpace(request.Description))
+                    return BadRequest("Название и описание не должны быть пустыми");
+
+                var currentUser = User.Identity?.Name;
+                var task = new Models.Task
                 {
-                    var task = _taskService.GetAll().FirstOrDefault(p => p.Id == id);
-                    task.Title = taskDto.title;
-                    task.Description = taskDto.description;
-                    task.IsCompleted = taskDto.isCompleted;
-                    _taskService.Commit();
-                    return Ok(task);
-                }
-                return Forbid();
-            }
-            return NotFound();
-        }
+                    Title = request.Title,
+                    Description = request.Description,
+                    OwnerLogin = currentUser,
+                    IsCompleted = false
+                };
 
-        [HttpDelete("{id}")]
-        [Authorize(Roles = "User, Admin")]
-        public IActionResult DeleteTask([FromRoute] int id)
-        {
-            if (_taskService.GetAll().Any(p => p.Id == id))
+                _context.Tasks.Add(task);
+                await _context.SaveChangesAsync();
+                return Created($"api/v1/tasks/{task.Id}", task);
+            }
+            public record PutTaskRequest(string Title, string Description, bool IsCompleted);
+            [HttpPut("{id}")]
+            public async Task<IActionResult> PutTask([FromRoute] int id, [FromBody] PutTaskRequest request)
             {
-                if (User.IsInRole("Admin") ||
-                    _taskService.GetAll().Any(p => p.OwnerLogin == User.Identity?.Name && p.Id == id))
-                {
-                    var task = _taskService.GetAll().FirstOrDefault(p => p.Id == id);
-                    _taskService.Delete(task);
-                    _taskService.Commit();
-                    return NoContent();
-                }
-                return Forbid();
-            }
-            return NotFound();
-        }
+                var existingTask = await _context.Tasks.FindAsync(id);
+                if (existingTask == null)
+                    return NotFound();
 
-        [HttpGet("all")]
-        [Authorize(Roles = "Admin")]
-        public IActionResult GetAll()
-        {
-            return Ok(_taskService.GetAll());
+                var currentUser = User.Identity?.Name;
+                var isAdmin = User.IsInRole("Admin");
+                if (!isAdmin && existingTask.OwnerLogin != currentUser)
+                    return Forbid();
+
+                if (string.IsNullOrWhiteSpace(request.Title) || string.IsNullOrWhiteSpace(request.Description))
+                    return BadRequest("Название и описание не должны быть пустыми");
+
+                existingTask.Title = request.Title;
+                existingTask.Description = request.Description;
+                existingTask.IsCompleted = request.IsCompleted;
+
+                await _context.SaveChangesAsync();
+                return Ok(existingTask);
+            }
+            [HttpDelete("{id}")]
+            public async Task<IActionResult> DeleteTask([FromRoute] int id)
+            {
+                var existingTask = await _context.Tasks.FindAsync(id);
+                if (existingTask == null)
+                    return NotFound();
+
+                var currentUser = User.Identity?.Name;
+                var isAdmin = User.IsInRole("Admin");
+                if (!isAdmin && existingTask.OwnerLogin != currentUser)
+                    return Forbid();
+
+                _context.Tasks.Remove(existingTask);
+                await _context.SaveChangesAsync();
+
+                return NoContent();
+            }
+            [HttpGet("all")]
+            [Authorize(Roles = "Admin")]
+            public async Task<ActionResult<IEnumerable<Models.Task>>> GetAll()
+            {
+                var list = await _context.Tasks.ToListAsync();
+                return Ok(list);
+            }
         }
-    }  
+        
 }

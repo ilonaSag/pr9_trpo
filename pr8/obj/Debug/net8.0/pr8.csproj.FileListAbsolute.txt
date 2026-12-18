@@ -171,3 +171,4 @@ D:\ТРПО\pr8\pr8\obj\Debug\net8.0\pr8.pdb
 D:\ТРПО\pr8\pr8\obj\Debug\net8.0\pr8.genruntimeconfig.cache
 D:\ТРПО\pr8\pr8\obj\Debug\net8.0\ref\pr8.dll
 D:\ТРПО\pr8\pr8\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\ТРПО\pr8\pr8\obj\Debug\net8.0\pr8.sourcelink.json
